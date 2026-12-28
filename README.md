@@ -58,9 +58,9 @@ const krishna = {
 
 | Metric | Value |
 |---|--:|
-| Contributions, last 12 months | 3,054 |
+| Contributions, last 12 months | 3,070 |
 | Longest streak | 19 days |
-| Current streak | 0 days |
+| Current streak | 1 days |
 | Public repositories | 43 |
 | Stars earned | 18 |
 
