@@ -60,7 +60,7 @@ const krishna = {
 |---|--:|
 | Contributions, last 12 months | 3,113 |
 | Longest streak | 19 days |
-| Current streak | 4 days |
+| Current streak | 0 days |
 | Public repositories | 43 |
 | Stars earned | 18 |
 
